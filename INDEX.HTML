@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stock FunBeat — Indian Stock Market Analytics &amp; Portfolio Tracker</title>
+  <meta
+    name="description"
+    content="Stock FunBeat provides fundamental health checks, quarterly earnings forensics, watchlist comparisons, and portfolio tracking for Indian equities for educational and informational purposes."
+  />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://stockfunbeat.in/" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://stockfunbeat.in/" />
+  <meta property="og:title" content="Stock FunBeat — Indian Stock Market Analytics" />
+  <meta
+    property="og:description"
+    content="Explore fundamental health scores, earnings forensics, and portfolio tracking tools for Indian stocks."
+  />
+
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #38bdf8;
+      --accent-text: #082f49;
+      --border: #334155;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #0284c7;
+        --accent-text: #ffffff;
+        --border: #cbd5e1;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 620px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18);
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: 1.6rem;
+      line-height: 1.25;
+    }
+
+    p {
+      margin: 0 0 16px;
+      color: var(--muted);
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      margin: 20px 0;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 8px;
+      background: var(--accent);
+      color: var(--accent-text);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .btn-primary:hover {
+      opacity: 0.92;
+    }
+
+    .status {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .disclaimer {
+      margin-top: 20px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+  </style>
+
+  <script>
+    (function () {
+      var targetUrl = "https://stock-funbeat.streamlit.app/?embed=true";
+      // Delay brief handoff slightly so browsers and crawlers can render initial DOM cleanly
+      window.addEventListener("DOMContentLoaded", function () {
+        var statusEl = document.getElementById("redirect-status");
+        if (statusEl) {
+          statusEl.textContent = "Opening Stock FunBeat app...";
+        }
+        window.setTimeout(function () {
+          try {
+            window.location.replace(targetUrl);
+          } catch (e) {
+            window.location.href = targetUrl;
+          }
+        }, 400);
+      });
+    })();
+  </script>
+</head>
+<body>
+  <main class="card">
+    <h1>Stock FunBeat</h1>
+    <p>
+      Analytical workspace for Indian equities featuring fundamental health checks, quarterly earnings
+      review, watchlist comparisons, and portfolio tracking.
+    </p>
+
+    <div class="actions">
+      <a
+        id="app-link"
+        class="btn-primary"
+        href="https://stock-funbeat.streamlit.app/?embed=true"
+        rel="noopener noreferrer"
+      >
+        Launch Stock FunBeat App
+      </a>
+      <span id="redirect-status" class="status">Preparing workspace...</span>
+    </div>
+
+    <noscript>
+      <p>
+        JavaScript is disabled in your browser. Click <strong>Launch Stock FunBeat App</strong> above
+        to open <code>https://stock-funbeat.streamlit.app/?embed=true</code>.
+      </p>
+    </noscript>
+
+    <section class="disclaimer" aria-label="Educational disclaimer">
+      <strong>Disclaimer:</strong> All data, charts, and calculations are provided strictly for
+      educational and informational purposes and do not constitute investment, trading, or financial
+      advice.
+    </section>
+  </main>
+</body>
+</html>
